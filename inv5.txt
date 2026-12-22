@@ -1,0 +1,3 @@
+Invoice No: INV-2043
+Billed to: Gupta Stationers
+Items: 40 notebooks at 60 rupees each

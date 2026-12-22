@@ -1,0 +1,5 @@
+Invoice No: INV-2041
+Date: 14 March 2026
+Billed to: Sharma Traders
+Items: 10 office chairs at 3500 rupees each
+Total: 35000 rupees

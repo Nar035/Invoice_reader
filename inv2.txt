@@ -1,0 +1,5 @@
+Invoice No: INV-2042
+Date: 2 April 2026
+Billed to: Patel Electronics
+Items: 5 ceiling fans at 2200 rupees each
+Total: 11000 rupees
